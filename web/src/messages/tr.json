@@ -7,6 +7,8 @@
     "members": "Üyeler",
     "signIn": "Giriş",
     "apiTokens": "API anahtarları",
+    "auditLog": "Denetim kaydı",
+    "backups": "Yedekler",
     "account": "Hesap"
   },
   "folder": {
@@ -171,6 +173,10 @@
     "signin": "Giriş",
     "signinDetail": "OpenAsy Identity, Keycloak veya Microsoft Entra ID gibi giriş sağlayıcıları ve hangi gruplarının hangi rolü verdiği.",
     "tokens": "API anahtarları",
-    "tokensDetail": "Betikler için. Her anahtarın bir rolü ve bitiş tarihi vardır; gizli değer bir kez gösterilir. Anahtarlar kimsenin postasını okuyamaz."
+    "tokensDetail": "Betikler için. Her anahtarın bir rolü ve bitiş tarihi vardır; gizli değer bir kez gösterilir. Anahtarlar kimsenin postasını okuyamaz.",
+    "audit-log": "Denetim kaydı",
+    "audit-logDetail": "Kim ne yaptı ve ne reddedildi.",
+    "backups": "Yedekler",
+    "backupsDetail": "Bu ürünün veritabanı kopyaları ve geri yükleme."
   }
 }
