@@ -83,9 +83,9 @@ restart, makes the account Mail uses, `openasy`, with the password in `stalwart-
 which includes the `impersonate` permission. It does only what is not done yet, so it is safe to run again.
 
 ```bash
-docker compose exec -e "$(cat stalwart.env)" mail node server/stalwart-setup.ts   # then it asks for a restart
+docker compose exec -e "$(cat stalwart.env)" mail /nodejs/bin/node server/stalwart-setup.ts   # then it asks for a restart
 docker compose restart stalwart
-docker compose exec -e "$(cat stalwart.env)" mail node server/stalwart-setup.ts
+docker compose exec -e "$(cat stalwart.env)" mail /nodejs/bin/node server/stalwart-setup.ts
 docker compose logs mail | grep 'no owner yet'
 ```
 

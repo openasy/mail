@@ -1,7 +1,7 @@
 // Stalwart's first start, done through its API instead of its admin pages: its host name and first domain, then, after
 // one restart, the service account Mail uses. Safe to run again: it does only what is not done yet.
 //
-//   docker compose exec -e STALWART_RECOVERY_ADMIN=admin:<password> mail node server/stalwart-setup.ts
+//   docker compose exec -e STALWART_RECOVERY_ADMIN=admin:<password> mail /nodejs/bin/node server/stalwart-setup.ts
 //
 // STALWART_RECOVERY_ADMIN is the same admin:<password> Stalwart is started with. It prints what it did, and exits 2
 // when Stalwart must be restarted (docker compose restart stalwart) before it is run again.
